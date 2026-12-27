@@ -49,7 +49,7 @@
       ]
     },
     "positions": {
-      "description": "Optional. Where the ship was when the scan was taken, read from the game's debug text (r_DisplayInfo): one row per \"Zone: <name> Pos: x y z\" line.",
+      "description": "Optional. Where the ship was when the scan was taken, read from the game's debug text (r_DisplayInfo, its \"Zone: <name> Pos: x y z\" lines): one row for the asteroid field, planet or station the ship was in, else the solar system, and one for the sector of the planet if it was in one. Older uploads have one row per Zone line.",
       "allowExtraColumns": false,
       "columns": [
         { "name": "capture_id", "type": "STRING", "description": "UUID v4 of the parent scan." },
